@@ -6,18 +6,20 @@ DodoCLI - это консольное приложение, предназнач
 В таблице ниже приведены основные группы команд. Для подробной информации переходите по ссылкам.
 
 | Команда | Описание | Документация |
-|---------|----------|:------------:|
-| `app` | Управление приложениями (Canary, Scale, Restart, Traffic, Secrets, Diagnose).  |       [README](docs/commands/app/app.md)       |
-| `cluster` | Управление локальным кластером (Kind) и ClusterSecrets.                        |   [README](docs/commands/cluster/cluster.md)   |
-| `db` | Временный доступ к базам данных MySQL (access, extend, revoke).                |      [README](docs/commands/db/db.md)      |
-| `workspace`| Управление стендом: VPN подключение, заморозка/разморозка, навигация.          | [README](docs/commands/workspace/workspace.md) |
-| `request` | Создание карточки запроса для дежурных инженеров (Duty Helper).                |     [README](docs/commands/request.md)     |
-| `init` | Инициализация утилиты, скачивание зависимостей и настройка контекстов.         |      [README](docs/commands/init.md)       |
-| `upgrade` | Обновление `dodocli` и зависимых инструментов до актуальной версии. |                       -                        |
-| `ui` | Запуск локальной платформы разработчика (IDP).                                 |                       -                        |
-| `kubectl` | Встроенный kubectl, для работы с k8s.                                          |                       -                        |
-| `kubectx` | Встроенный kubectx, для переключения между контекстами кластеров.              |                       -                        |
-| `kubens` | Встроенный kubens, для быстрого переключения между неймспейсами.               |                       -                        |
+| :--- | :--- | :---: |
+| `app` | Управление приложениями в Kubernetes. | [README](docs/commands/app/app.md) |
+| `cluster` | Управление контекстами Kubernetes, локальным кластером Kind и секретами кластера. | [README](docs/commands/cluster/cluster.md) |
+| `mysql` | Временный доступ к MySQL через MySQLProxy и выдача доступа гостю. | [README](docs/commands/mysql.md) |
+| `mongo` | Временный доступ к MongoDB через MongoProxy и выдача доступа гостю. | [README](docs/commands/mongo.md) |
+| `workspace` | Подключение к VPN, управление состоянием стенда и секретами. | [README](docs/commands/workspace/workspace.md) |
+| `request` | Создание карточки запроса для дежурных инженеров (Duty Helper). | [README](docs/commands/request.md) |
+| `config` | Просмотр и изменение настроек dodocli. | [README](docs/commands/config.md) |
+| `init` | Инициализация утилиты, скачивание зависимостей и настройка контекстов. | [README](docs/commands/init.md) |
+| `upgrade` | Обновление dodocli и зависимых инструментов. | - |
+| `ui` | Запуск локальной платформы разработчика (IDP). | [README](docs/plugins/ui/README.md) |
+| `kubectl` | Запуск встроенного kubectl. | - |
+| `kubectx` | Просмотр и переключение контекстов Kubernetes. | - |
+| `kubens` | Просмотр и переключение неймспейсов в текущем контексте. | - |
 
 ---
 
